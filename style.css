@@ -2,7 +2,7 @@ body {
     font-family: Arial, sans-serif;
     margin: 0;
     padding: 0;
-    background-color: #f2f2f2;
+    background-color: yellow;
 }
 
 nav {
@@ -189,10 +189,12 @@ section p {
         padding: 30px 15px;
     }
 
-    .accueil img {
-        width: 140px;
-        height: 140px;
-    }
+.accueil img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+}
 
 }
 footer {
@@ -216,4 +218,62 @@ section {
         opacity: 1;
         transform: translateY(0);
     }
+}
+/* Nouvelle présentation de l'accueil */
+
+.accueil {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    text-align: left;
+    min-height: 80vh;
+}
+
+.accueil img {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.presentation {
+    max-width: 600px;
+}
+
+.presentation h1 {
+    font-size: 40px;
+    color: #003366;
+}
+
+.presentation h2 {
+    color: #555;
+}
+
+.presentation p {
+    line-height: 1.6;
+}
+
+.bouton-contact {
+    margin-left: 10px;
+    background-color: #25D366 !important;
+}
+
+
+@media screen and (max-width: 600px) {
+
+    .accueil {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .accueil img {
+        width: 180px;
+        height: 180px;
+    }
+
+    .presentation h1 {
+        font-size: 28px;
+    }
+
 }
